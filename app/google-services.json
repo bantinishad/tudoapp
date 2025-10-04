@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "715534327708",
+    "project_id": "tudoapp-c6386",
+    "storage_bucket": "tudoapp-c6386.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715534327708:android:8865ff8e35148bd9a53259",
+        "android_client_info": {
+          "package_name": "com.example.tudoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALF2aezo8PvRnbNtrl7WJIGDnMGEvLhUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715534327708:android:bd7cb3c79df7c875a53259",
+        "android_client_info": {
+          "package_name": "com.example.tudoapp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALF2aezo8PvRnbNtrl7WJIGDnMGEvLhUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
